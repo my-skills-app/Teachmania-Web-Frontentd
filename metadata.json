@@ -1,0 +1,6 @@
+{
+  "name": "Board Exam by Khan Sir",
+  "description": "Student learning portal for Bihar Board, Polytechnic, Paramedical, D.El.Ed, and Spoken English batches with live classes, playlists, panel PDFs, practice tests, and support tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

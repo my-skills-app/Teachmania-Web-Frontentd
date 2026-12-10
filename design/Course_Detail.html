@@ -1,0 +1,436 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Detail — Ranker Batch Class 10th</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="764afb0c36df4477===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#06095B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#13197A',
+        'light-on-primary-container': '#D6DAFF',
+        'light-primary-tint': '#EEF0FF',
+        'light-on-primary-tint': '#06095B',
+        'light-secondary': '#4D5B94',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B0BEFE',
+        'light-on-secondary-container': '#3D4C83',
+        'light-tertiary': '#8E0026',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BA0035',
+        'light-on-tertiary-container': '#FFC7C9',
+        'light-tertiary-tint': '#FFEDEC',
+        'light-on-tertiary-tint': '#68001A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F8F9FA',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F5',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E3E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#1D2C63',
+        'dark-secondary-container': '#35437B',
+        'dark-on-secondary-container': '#A4B2F1',
+        'dark-tertiary': '#FFB3B6',
+        'dark-on-tertiary': '#68001A',
+        'dark-tertiary-container': '#BA0035',
+        'dark-on-tertiary-container': '#FFC7C9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E3E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#111415',
+        'dark-surface-bright': '#373A3B',
+        'dark-surface-container-lowest': '#0C0F10',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#323536',
+        'dark-on-surface': '#E1E3E4',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E3E4',
+        'dark-inverse-on-surface': '#2E3132',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-sm': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-sm-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row bg-light-surface">
+
+    <!-- Persistent Left Sidebar (Shell parity) -->
+    <aside class="w-full lg:w-64 shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-surface-container-highest flex flex-col justify-between">
+      <div>
+        <div class="h-16 px-gutter-lg bg-light-primary text-light-on-primary flex items-center gap-gutter-md">
+          <div class="w-9 h-9 rounded-full bg-light-on-primary text-light-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">school</span>
+          </div>
+          <div class="min-w-0">
+            <p class="font-headline text-title-md text-light-on-primary leading-tight" data-design-text-token="title-md">Board Exam</p>
+            <p class="font-body text-body-sm text-light-on-primary-container leading-tight" data-design-text-token="body-sm">by Khan Sir</p>
+          </div>
+        </div>
+
+        <div class="p-gutter-lg pb-gutter-sm">
+          <div class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-surface-container-highest flex items-center gap-gutter-md">
+            <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+            </div>
+            <div class="min-w-0">
+              <p class="font-title text-title-sm text-light-on-surface truncate" data-design-text-token="title-sm">Aryan Dev</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant truncate" data-design-text-token="body-sm">Student · Class 10</p>
+            </div>
+          </div>
+        </div>
+
+        <nav aria-label="Main navigation" class="px-gutter-lg py-gutter-sm flex flex-col gap-gutter-xs">
+          <a href="../student-dashboard/StudentDashboard.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">grid_view</span>
+            <span data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="../all-courses/AllCourses.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="label-lg">All Courses</span>
+          </a>
+          <a href="../my-courses/MyCourses.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">school</span>
+            <span data-design-text-token="label-lg">My Courses</span>
+          </a>
+          <a href="../live-classes/LiveClasses.html" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">sensors</span>
+              <span data-design-text-token="label-lg">Live Classes</span>
+            </span>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Live class active" class="inline-block w-2 h-2 rounded-full bg-light-tertiary"></span>
+          </a>
+          <a href="#profile" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg">Profile</span>
+          </a>
+          <a href="#support" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">confirmation_number</span>
+            <span data-design-text-token="label-lg">Help &amp; Support</span>
+          </a>
+          <a href="#notes" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">layers</span>
+            <span data-design-text-token="label-lg">Saved Notes</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-lg border-t border-light-surface-container">
+        <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg bg-light-surface-container-lowest border border-light-surface-container-highest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">logout</span>
+          <span data-design-text-token="label-lg">Sign Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Contextual Header -->
+      <header class="h-16 bg-light-surface-container-lowest border-b border-light-surface-container-highest px-gutter-xl flex items-center justify-between gap-gutter-lg sticky top-0 z-20">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <a href="../all-courses/AllCourses.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">Back to Courses</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-tint text-light-on-primary-tint font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">layers</span>
+            <span data-design-text-token="label-md">Bihar Board</span>
+          </div>
+
+          <div class="relative">
+            <!-- COMPONENT: button-icon -->
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="9 unread notifications" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-lowest border border-light-surface-container-highest text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">notifications</span>
+            </button>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-5 h-5 px-gutter-xs rounded-full bg-light-tertiary text-light-on-tertiary font-mono text-mono-sm tabular-nums">
+              <span data-design-text-token="mono-sm">9+</span>
+            </span>
+          </div>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle theme" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-lowest border border-light-surface-container-highest text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">light_mode</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-gutter-xl max-w-7xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left Column (7 cols): Course Overview, Features, Intro Video -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+
+          <article class="bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-primary-tint text-light-on-primary-tint font-label text-label-sm" data-design-text-token="label-sm">BIHAR BOARD · CLASS 10</span>
+                <span class="inline-flex items-center gap-gutter-xs font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">
+                  <span class="material-symbols-outlined text-title-sm text-warning" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  4.9
+                </span>
+              </div>
+              <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Ranker बैच — Class 10th Crash Course</h1>
+              <div class="flex flex-wrap items-center gap-gutter-md font-body text-body-sm text-light-on-surface-variant">
+                <span class="inline-flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-sm text-light-primary" aria-hidden="true">videocam</span>
+                  <span data-design-text-token="body-sm">Live &amp; Recorded</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-sm text-light-primary" aria-hidden="true">schedule</span>
+                  <span data-design-text-token="body-sm">60+ Hours</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-sm text-light-primary" aria-hidden="true">group</span>
+                  <span data-design-text-token="body-sm">1,240+ Students</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Real Course Details (replacing "No details available.") -->
+            <div class="pt-gutter-md border-t border-light-surface-container flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-sm text-light-on-surface flex items-center gap-gutter-xs" data-design-text-token="headline-sm">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">description</span>
+                <span>Course Details</span>
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Complete fast-track revision batch for Bihar Board Class 10th students covering Science, Maths, SST, Hindi, and Sanskrit with previous year question papers and model tests.
+              </p>
+            </div>
+
+            <!-- Features -->
+            <div class="pt-gutter-md border-t border-light-surface-container flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-sm text-light-on-surface flex items-center gap-gutter-xs" data-design-text-token="headline-sm">
+                <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">verified</span>
+                <span>Features</span>
+              </h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">videocam</span>
+                  <span data-design-text-token="body-md">Live Classes</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">play_circle</span>
+                  <span data-design-text-token="body-md">Recorded Videos</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">description</span>
+                  <span data-design-text-token="body-md">Panel Study Notes</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">picture_as_pdf</span>
+                  <span data-design-text-token="body-md">Downloadable PDFs</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Mock Tests</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-title-md text-success" aria-hidden="true">star</span>
+                  <span data-design-text-token="body-md">Topper Guidance</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Clean Introduction Video Preview -->
+            <div class="pt-gutter-md border-t border-light-surface-container flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-sm text-light-on-surface flex items-center gap-gutter-xs" data-design-text-token="headline-sm">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">play_circle</span>
+                  <span>Introduction Video</span>
+                </h2>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">04:32</span>
+              </div>
+              <div class="rounded-lg overflow-hidden border border-light-surface-container-highest bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKdxTPyFrDtC3f6cU60hIn8n7tmuA8xem2mTfSXgwqDIfe2mSrD9mk7k-CSAbsK5hhxyDBBG8OB8UKIBhenmX9elXjBDYlH1uDjeI74ZR0hJFOSg1RfCw9OOaAA4vn6FRyTY06PaiWhHaETnJw9O3UKjjUzOzxAGdVedidg1OkA_QIHOCHhMPVlYIm0ZylWXi9XvSWjMA914T2gKrv02V5M44v3crLYz6gR5uO64i6TfLsDQ" alt="Ranker Batch Introduction Video preview" class="w-full h-48 object-cover" data-stitch-original-src="6d50e983918d1190===../../images/batch_ranker.jpg">
+                <div class="p-gutter-md flex items-center justify-between gap-gutter-md bg-light-surface-container-lowest border-t border-light-surface-container">
+                  <span class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Course Orientation &amp; Exam Strategy — Khan Sir</span>
+                  <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-md bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+                    <span class="material-symbols-outlined text-title-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+                    <span data-design-text-token="label-md">Watch Intro</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Right Column (5 cols): Enroll Card + Clean Structured Timetable -->
+        <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+
+          <!-- Enroll Card -->
+          <div class="bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKdxTPyFrDtC3f6cU60hIn8n7tmuA8xem2mTfSXgwqDIfe2mSrD9mk7k-CSAbsK5hhxyDBBG8OB8UKIBhenmX9elXjBDYlH1uDjeI74ZR0hJFOSg1RfCw9OOaAA4vn6FRyTY06PaiWhHaETnJw9O3UKjjUzOzxAGdVedidg1OkA_QIHOCHhMPVlYIm0ZylWXi9XvSWjMA914T2gKrv02V5M44v3crLYz6gR5uO64i6TfLsDQ" alt="Ranker Batch Class 10th Crash Course" class="w-full h-44 object-cover border-b border-light-surface-container" data-stitch-original-src="6d50e983918d1190===../../images/batch_ranker.jpg">
+            <div class="p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex items-baseline justify-between gap-gutter-sm">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-mono text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">₹199</span>
+                  <span class="font-mono text-mono-md text-light-on-surface-variant line-through tabular-nums" data-design-text-token="mono-md">₹499</span>
+                </div>
+                <span class="px-gutter-sm py-gutter-xs rounded-sm bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">60% OFF</span>
+              </div>
+
+              <button type="button" class="w-full py-gutter-md rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Enroll Now</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Clean Structured Timetable (replacing blurry static poster image) -->
+          <div class="bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-headline-sm text-light-on-surface flex items-center gap-gutter-xs" data-design-text-token="headline-sm">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">schedule</span>
+                <span>Weekly Timetable</span>
+              </h2>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Morning &amp; Evening</span>
+            </div>
+
+            <div class="divide-y divide-light-surface-container border border-light-surface-container rounded-lg overflow-hidden">
+              <div class="grid grid-cols-3 gap-gutter-sm px-gutter-md py-gutter-sm bg-light-surface-container-low font-label text-label-sm text-light-on-surface-variant">
+                <span data-design-text-token="label-sm">DAY</span>
+                <span data-design-text-token="label-sm">8:00 AM</span>
+                <span data-design-text-token="label-sm">4:00 PM</span>
+              </div>
+              <div class="grid grid-cols-3 gap-gutter-sm px-gutter-md py-gutter-sm font-body text-body-sm">
+                <span class="font-title text-light-on-surface" data-design-text-token="body-sm">Mon / Wed / Fri</span>
+                <span class="text-light-primary" data-design-text-token="body-sm">SST</span>
+                <span class="text-light-on-surface" data-design-text-token="body-sm">Maths</span>
+              </div>
+              <div class="grid grid-cols-3 gap-gutter-sm px-gutter-md py-gutter-sm font-body text-body-sm">
+                <span class="font-title text-light-on-surface" data-design-text-token="body-sm">Tue / Sat</span>
+                <span class="text-light-primary" data-design-text-token="body-sm">Hindi</span>
+                <span class="text-light-on-surface" data-design-text-token="body-sm">Science</span>
+              </div>
+              <div class="grid grid-cols-3 gap-gutter-sm px-gutter-md py-gutter-sm font-body text-body-sm">
+                <span class="font-title text-light-on-surface" data-design-text-token="body-sm">Thursday</span>
+                <span class="text-light-primary" data-design-text-token="body-sm">Sanskrit</span>
+                <span class="text-light-on-surface" data-design-text-token="body-sm">Science</span>
+              </div>
+              <div class="grid grid-cols-3 gap-gutter-sm px-gutter-md py-gutter-sm bg-light-primary-tint font-body text-body-sm">
+                <span class="font-title text-light-on-primary-tint" data-design-text-token="body-sm">Sunday</span>
+                <span class="col-span-2 text-light-on-primary-tint" data-design-text-token="body-sm">Weekly Revision · Model Test · PYQ</span>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+
+      </main>
+    </div>
+  </div>
+
+
+
+</body></html>

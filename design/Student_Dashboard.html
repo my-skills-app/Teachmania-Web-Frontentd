@@ -1,0 +1,490 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard — Board Exam by Khan Sir</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="764afb0c36df4477===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#06095B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#13197A',
+        'light-on-primary-container': '#D6DAFF',
+        'light-primary-tint': '#EEF0FF',
+        'light-on-primary-tint': '#06095B',
+        'light-secondary': '#4D5B94',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B0BEFE',
+        'light-on-secondary-container': '#3D4C83',
+        'light-tertiary': '#8E0026',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BA0035',
+        'light-on-tertiary-container': '#FFC7C9',
+        'light-tertiary-tint': '#FFEDEC',
+        'light-on-tertiary-tint': '#68001A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F8F9FA',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F5',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E3E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#1D2C63',
+        'dark-secondary-container': '#35437B',
+        'dark-on-secondary-container': '#A4B2F1',
+        'dark-tertiary': '#FFB3B6',
+        'dark-on-tertiary': '#68001A',
+        'dark-tertiary-container': '#BA0035',
+        'dark-on-tertiary-container': '#FFC7C9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E3E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#111415',
+        'dark-surface-bright': '#373A3B',
+        'dark-surface-container-lowest': '#0C0F10',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#323536',
+        'dark-on-surface': '#E1E3E4',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E3E4',
+        'dark-inverse-on-surface': '#2E3132',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-sm': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-sm-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row bg-light-surface">
+
+    <!-- Persistent Left Sidebar (Fixed structure from original UI, with contrast & clarity fixes) -->
+    <aside class="w-full lg:w-64 shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-surface-container-highest flex flex-col justify-between">
+      <div>
+        <!-- Deep Navy Brand Header (removed invisible dark sun icon) -->
+        <div class="h-16 px-gutter-lg bg-light-primary text-light-on-primary flex items-center gap-gutter-md">
+          <div class="w-9 h-9 rounded-full bg-light-on-primary text-light-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">school</span>
+          </div>
+          <div class="min-w-0">
+            <p class="font-headline text-title-md text-light-on-primary leading-tight" data-design-text-token="title-md">Board Exam</p>
+            <p class="font-body text-body-sm text-light-on-primary-container leading-tight" data-design-text-token="body-sm">by Khan Sir</p>
+          </div>
+        </div>
+
+        <!-- Student Profile Card (removed duplicate Bihar Board pill) -->
+        <div class="p-gutter-lg pb-gutter-sm">
+          <div class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-surface-container-highest flex items-center gap-gutter-md">
+            <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+            </div>
+            <div class="min-w-0">
+              <p class="font-title text-title-sm text-light-on-surface truncate" data-design-text-token="title-sm">Aryan Dev</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant truncate" data-design-text-token="body-sm">Student · Class 10</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Primary Navigation (clarified Ticket -> Help & Support, Stream -> Saved Notes) -->
+        <nav aria-label="Main navigation" class="px-gutter-lg py-gutter-sm flex flex-col gap-gutter-xs">
+          <a href="#dashboard" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">grid_view</span>
+            <span data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="#all-courses" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="label-lg">All Courses</span>
+          </a>
+          <a href="#my-courses" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">school</span>
+            <span data-design-text-token="label-lg">My Courses</span>
+          </a>
+          <a href="#live-classes" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">sensors</span>
+              <span data-design-text-token="label-lg">Live Classes</span>
+            </span>
+            <!-- COMPONENT: badge-dot -->
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Live class active" class="inline-block w-2 h-2 rounded-full bg-light-tertiary"></span>
+          </a>
+          <a href="#profile" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg">Profile</span>
+          </a>
+          <a href="#support" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">confirmation_number</span>
+            <span data-design-text-token="label-lg">Help &amp; Support</span>
+          </a>
+          <a href="#notes" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">layers</span>
+            <span data-design-text-token="label-lg">Saved Notes</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sign Out Footer -->
+      <div class="p-gutter-lg border-t border-light-surface-container">
+        <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg bg-light-surface-container-lowest border border-light-surface-container-highest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">logout</span>
+          <span data-design-text-token="label-lg">Sign Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Header Bar (eliminated double greeting; kept board pill, notifications, theme toggle) -->
+      <header class="h-16 bg-light-surface-container-lowest border-b border-light-surface-container-highest px-gutter-xl flex items-center justify-between gap-gutter-lg sticky top-0 z-20">
+        <div class="min-w-0">
+          <h1 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Student Dashboard</h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Your batches, live classes, and study progress</p>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-tint text-light-on-primary-tint font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">layers</span>
+            <span data-design-text-token="label-md">Bihar Board</span>
+          </div>
+
+          <div class="relative">
+            <!-- COMPONENT: button-icon -->
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="9 unread notifications" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-lowest border border-light-surface-container-highest text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">notifications</span>
+            </button>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-5 h-5 px-gutter-xs rounded-full bg-light-tertiary text-light-on-tertiary font-mono text-mono-sm tabular-nums">
+              <span data-design-text-token="mono-sm">9+</span>
+            </span>
+          </div>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle theme" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-lowest border border-light-surface-container-highest text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">light_mode</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-gutter-xl max-w-7xl w-full mx-auto flex flex-col gap-gutter-xl">
+
+        <!-- 1. Hero Greeting & Resume Card (actionable, no duplicate text) -->
+        <section aria-label="Learning hub" class="bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl p-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-md">Learning hub</span>
+            </span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Namaste, Aryan</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Resume where you left off: Polytechnic 2027 · मापन (Measurement) | Lec-02 (65% watched)
+            </p>
+          </div>
+
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+            <span data-design-text-token="label-lg">Continue learning</span>
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">north_east</span>
+          </button>
+        </section>
+
+        <!-- 2. Featured Course Banners (fixed overlapping buttons & unreadable text) -->
+        <section aria-label="Featured courses" class="relative">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+            <!-- Course Banner 1: D.El.Ed -->
+            <article class="bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl overflow-hidden flex flex-col justify-between h-full">
+              <div class="p-gutter-lg flex gap-gutter-lg items-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlO8dO96ss6DaeqpJTgd4SY0VH0bMY7UE9SYdNIH53naZE40Lkgj9CqzW_WIRe_JhcNeSAoUrDfq3hZtEpmt6aZfnxIH5IDnp-_reqhAVkSzT8KpoHIBBCw2504o8nTK7GT27EUrL8b7HAhRePmXVkPy55sGtlqMFhfJITee5Kw57EG5gRINZJOTcIHBdLlqlJMReNHFnnXmX9_-qvGPS_DPPsYMDQaKlH3AJvzlaxbA8EOw" alt="D.El.Ed Entrance Complete Batch" class="w-32 h-24 object-cover rounded-lg shrink-0 border border-light-surface-container" data-stitch-original-src="98fa86bb076ecaac===../../images/batch_deled.jpg">
+                <div class="flex flex-col gap-gutter-xs min-w-0">
+                  <span class="font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">Special Offer · All 6 Subjects</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">D.El.Ed Entrance Complete</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Full syllabus, panel PDFs &amp; mock tests</p>
+                </div>
+              </div>
+              <div class="px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-surface-container flex items-center justify-between gap-gutter-md">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-mono text-headline-sm text-light-on-surface tabular-nums" data-design-text-token="headline-sm">₹499</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="mono-sm">₹999</span>
+                </div>
+                <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Explore Course</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Course Banner 2: Ranker Batch -->
+            <article class="bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl overflow-hidden flex flex-col justify-between h-full">
+              <div class="p-gutter-lg flex gap-gutter-lg items-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKdxTPyFrDtC3f6cU60hIn8n7tmuA8xem2mTfSXgwqDIfe2mSrD9mk7k-CSAbsK5hhxyDBBG8OB8UKIBhenmX9elXjBDYlH1uDjeI74ZR0hJFOSg1RfCw9OOaAA4vn6FRyTY06PaiWhHaETnJw9O3UKjjUzOzxAGdVedidg1OkA_QIHOCHhMPVlYIm0ZylWXi9XvSWjMA914T2gKrv02V5M44v3crLYz6gR5uO64i6TfLsDQ" alt="Ranker Batch Class 10th Crash Course" class="w-32 h-24 object-cover rounded-lg shrink-0 border border-light-surface-container" data-stitch-original-src="6d50e983918d1190===../../images/batch_ranker.jpg">
+                <div class="flex flex-col gap-gutter-xs min-w-0">
+                  <span class="font-label text-label-sm text-light-tertiary uppercase tracking-wider" data-design-text-token="label-sm">Launching · Class 10th</span>
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Ranker Batch Crash Course</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Live classes, panel PDFs &amp; exam approach</p>
+                </div>
+              </div>
+              <div class="px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-surface-container flex items-center justify-between gap-gutter-md">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-mono text-headline-sm text-light-on-surface tabular-nums" data-design-text-token="headline-sm">₹249</span>
+                </div>
+                <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Explore Course</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- 3. 4 Metric Cards (removed noisy "Live count" pills, made 0-states actionable) -->
+        <section aria-label="Study metrics" class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <article class="bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <div class="w-10 h-10 rounded-lg bg-light-primary-tint text-light-on-primary-tint flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu_book</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">My Courses</span>
+              <span class="font-mono text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">2</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Enrolled batches</span>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <div class="w-10 h-10 rounded-lg bg-light-primary-tint text-light-on-primary-tint flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">videocam</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Videos Watched</span>
+              <span class="font-mono text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">9</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Lectures &amp; live sessions</span>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <div class="w-10 h-10 rounded-lg bg-success-container text-on-success-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">description</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">PDFs Opened</span>
+              <span class="font-mono text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">0</span>
+              <a href="#notes" class="font-label text-label-md text-light-primary hover:underline" data-design-text-token="label-md">Open panel notes →</a>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <div class="w-10 h-10 rounded-lg bg-light-tertiary-tint text-light-on-tertiary-tint flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">assignment</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tests Taken</span>
+              <span class="font-mono text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">0</span>
+              <a href="#tests" class="font-label text-label-md text-light-primary hover:underline" data-design-text-token="label-md">Start practice test →</a>
+            </div>
+          </article>
+        </section>
+
+        <!-- 4. Bottom Row: Recent Activity + Quick Actions (meaningful titles & real shortcuts) -->
+        <section aria-label="Activity and shortcuts" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+
+          <!-- Recent Activity (8 cols) -->
+          <div class="lg:col-span-8 bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">schedule</span>
+              <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Recent Activity</h2>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <!-- Live item with real title -->
+              <a href="#live-session" class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-surface-container hover:border-light-tertiary flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md min-w-0">
+                  <div class="w-10 h-10 rounded-lg bg-light-tertiary-tint text-light-on-tertiary-tint flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">sensors</span>
+                  </div>
+                  <div class="min-w-0">
+                    <div class="flex items-center gap-gutter-sm">
+                      <h3 class="font-title text-title-sm text-light-on-surface truncate" data-design-text-token="title-sm">Physics Live: Units &amp; Measurement · Khan Sir</h3>
+                      <!-- COMPONENT: badge-status -->
+                      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-light-tertiary-tint text-light-on-tertiary-tint font-label text-label-sm shrink-0">
+                        <span data-design-text-token="label-sm">LIVE</span>
+                      </span>
+                    </div>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Started 12m ago · Join active doubt session</p>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+              </a>
+
+              <!-- Lecture 1 -->
+              <a href="#lec-01" class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-surface-container hover:border-light-primary flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md min-w-0">
+                  <div class="w-10 h-10 rounded-lg bg-light-primary-tint text-light-on-primary-tint flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">play_circle</span>
+                  </div>
+                  <div class="min-w-0">
+                    <h3 class="font-title text-title-sm text-light-on-surface truncate" data-design-text-token="title-sm">Polytechnic 2027 | मापन (Measurement | Lec-01)</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Video · 17h ago · Completed</p>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+              </a>
+
+              <!-- Lecture 2 -->
+              <a href="#lec-02" class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-surface-container hover:border-light-primary flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md min-w-0">
+                  <div class="w-10 h-10 rounded-lg bg-light-primary-tint text-light-on-primary-tint flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">play_circle</span>
+                  </div>
+                  <div class="min-w-0">
+                    <h3 class="font-title text-title-sm text-light-on-surface truncate" data-design-text-token="title-sm">Polytechnic 2027 | मापन (Measurement | Lec-02)</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Video · 18h ago · 65% watched</p>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Actions (4 cols — direct study tasks instead of duplicating sidebar links) -->
+          <div class="lg:col-span-4 bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl p-gutter-lg flex flex-col gap-gutter-md h-full">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm text-success" aria-hidden="true">bolt</span>
+              <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Quick Actions</h2>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <button type="button" class="w-full px-gutter-md py-gutter-md rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg flex items-center gap-gutter-md hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+                <span data-design-text-token="label-lg">Resume Last Lecture</span>
+              </button>
+
+              <button type="button" class="w-full px-gutter-md py-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-surface-container-highest text-light-on-surface font-label text-label-lg flex items-center gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-headline-sm text-light-tertiary" aria-hidden="true">sensors</span>
+                <span data-design-text-token="label-lg">Join Live Doubt Class</span>
+              </button>
+
+              <button type="button" class="w-full px-gutter-md py-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-surface-container-highest text-light-on-surface font-label text-label-lg flex items-center gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">picture_as_pdf</span>
+                <span data-design-text-token="label-lg">Download Panel PDFs</span>
+              </button>
+
+              <button type="button" class="w-full px-gutter-md py-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-surface-container-highest text-light-on-surface font-label text-label-lg flex items-center gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-headline-sm text-success" aria-hidden="true">quiz</span>
+                <span data-design-text-token="label-lg">Take Practice Test</span>
+              </button>
+            </div>
+          </div>
+
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+
+
+</body></html>

@@ -1,0 +1,587 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Playlist — Polytechnic 2027</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#06095B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#13197A',
+        'light-on-primary-container': '#D6DAFF',
+        'light-primary-tint': '#EEF0FF',
+        'light-on-primary-tint': '#06095B',
+        'light-secondary': '#4D5B94',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B0BEFE',
+        'light-on-secondary-container': '#3D4C83',
+        'light-tertiary': '#8E0026',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BA0035',
+        'light-on-tertiary-container': '#FFC7C9',
+        'light-tertiary-tint': '#FFEDEC',
+        'light-on-tertiary-tint': '#68001A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F8F9FA',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F5',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E3E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#1D2C63',
+        'dark-secondary-container': '#35437B',
+        'dark-on-secondary-container': '#A4B2F1',
+        'dark-tertiary': '#FFB3B6',
+        'dark-on-tertiary': '#68001A',
+        'dark-tertiary-container': '#BA0035',
+        'dark-on-tertiary-container': '#FFC7C9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E3E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#111415',
+        'dark-surface-bright': '#373A3B',
+        'dark-surface-container-lowest': '#0C0F10',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#323536',
+        'dark-on-surface': '#E1E3E4',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E3E4',
+        'dark-inverse-on-surface': '#2E3132',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-sm': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-sm-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-[1024px] flex flex-col lg:flex-row bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Persistent Left Sidebar (Shell parity) -->
+    <aside class="w-full lg:w-64 shrink-0 min-h-[1024px] bg-light-surface-container-lowest border-r border-light-surface-container-highest flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div>
+        <div class="h-16 px-gutter-lg bg-light-primary text-light-on-primary flex items-center gap-gutter-md">
+          <div class="w-9 h-9 rounded-full bg-light-on-primary text-light-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">school</span>
+          </div>
+          <div class="min-w-0">
+            <p class="font-headline text-title-md text-light-on-primary leading-tight" data-design-text-token="title-md">Board Exam</p>
+            <p class="font-body text-body-sm text-light-on-primary-container leading-tight" data-design-text-token="body-sm">by Khan Sir</p>
+          </div>
+        </div>
+
+        <div class="p-gutter-lg pb-gutter-sm">
+          <div class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-surface-container-highest flex items-center gap-gutter-md">
+            <div class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+            </div>
+            <div class="min-w-0">
+              <p class="font-title text-title-sm text-light-on-surface truncate" data-design-text-token="title-sm">Aryan Dev</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant truncate" data-design-text-token="body-sm">Student · Class 10</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Primary Navigation (My Courses active) -->
+        <nav aria-label="Main navigation" class="px-gutter-lg py-gutter-sm flex flex-col gap-gutter-xs">
+          <a href="../student-dashboard/StudentDashboard.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">grid_view</span>
+            <span data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="../all-courses/AllCourses.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="label-lg">All Courses</span>
+          </a>
+          <a href="../my-courses/MyCourses.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">school</span>
+            <span data-design-text-token="label-lg">My Courses</span>
+          </a>
+          <a href="../live-classes/LiveClasses.html" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">sensors</span>
+              <span data-design-text-token="label-lg">Live Classes</span>
+            </span>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Live class active" class="inline-block w-2 h-2 rounded-full bg-light-tertiary"></span>
+          </a>
+          <a href="../profile/Profile.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg">Profile</span>
+          </a>
+          <a href="../help-support/HelpSupport.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">confirmation_number</span>
+            <span data-design-text-token="label-lg">Help &amp; Support</span>
+          </a>
+          <a href="#notes" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">layers</span>
+            <span data-design-text-token="label-lg">Saved Notes</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-lg border-t border-light-surface-container">
+        <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg bg-light-surface-container-lowest border border-light-surface-container-highest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">logout</span>
+          <span data-design-text-token="label-lg">Sign Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Contextual Header -->
+      <header class="h-16 bg-light-surface-container-lowest border-b border-light-surface-container-highest px-gutter-xl flex items-center justify-between gap-gutter-lg sticky top-0 z-20">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <a href="../my-courses/MyCourses.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">Back to My Courses</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-tint text-light-on-primary-tint font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">layers</span>
+            <span data-design-text-token="label-md">Bihar Board</span>
+          </div>
+
+          <div class="relative">
+            <!-- COMPONENT: button-icon -->
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="9 unread notifications" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-lowest border border-light-surface-container-highest text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">notifications</span>
+            </button>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-5 h-5 px-gutter-xs rounded-full bg-light-tertiary text-light-on-tertiary font-mono text-mono-sm tabular-nums">
+              <span data-design-text-token="mono-sm">9+</span>
+            </span>
+          </div>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle theme" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-surface-container-lowest border border-light-surface-container-highest text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">light_mode</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-gutter-xl max-w-7xl w-full mx-auto flex flex-col gap-gutter-xl">
+
+        <!-- 1. Deep Navy Playlist Banner with Interactive Breadcrumb -->
+        <section aria-label="Course playlist header" class="bg-light-primary text-light-on-primary rounded-xl p-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <!-- Interactive Breadcrumb -->
+            <nav aria-label="Playlist breadcrumb" class="flex flex-wrap items-center gap-gutter-xs font-label text-label-md text-light-on-primary-container">
+              <button type="button" data-level="subjects" class="crumb-btn hover:text-light-on-primary hover:underline">Course Playlist</button>
+              <span class="material-symbols-outlined text-title-sm" aria-hidden="true">chevron_right</span>
+              <button type="button" data-level="chapters" class="crumb-btn hover:text-light-on-primary hover:underline">Physics</button>
+              <span class="material-symbols-outlined text-title-sm" aria-hidden="true">chevron_right</span>
+              <span id="current-crumb" class="text-light-on-primary font-label text-label-md" data-design-text-token="label-md">मापन (Measurement)</span>
+            </nav>
+
+            <h1 id="playlist-title" class="font-headline text-headline-lg text-light-on-primary" data-design-text-token="headline-lg">मापन (Measurement)</h1>
+            <p id="playlist-subtitle" class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">
+              सेतु Batch — Polytechnic 2027 · 5 Lectures &amp; 4 Panel PDFs
+            </p>
+          </div>
+
+          <button id="playlist-back-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-lg bg-light-primary-container text-light-on-primary font-label text-label-lg hover:opacity-95 transition-opacity duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">All Chapters</span>
+          </button>
+        </section>
+
+        <!-- 2. Chapter Content Panel (Default view: clean, unclipped lectures & PDFs with SINGLE filter bar) -->
+        <section id="level-chapter" class="bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl p-gutter-xl flex flex-col gap-gutter-lg">
+
+          <!-- Single Unified Filter Bar (removed duplicate second filter bar!) -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-surface-container">
+            <div role="tablist" aria-label="Filter chapter content" class="inline-flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded-lg bg-light-surface-container border border-light-surface-container-highest">
+              <button type="button" role="tab" aria-selected="true" data-type="all" class="content-tab px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg shadow-sm transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">All (6)</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-type="video" class="content-tab px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Videos (3)</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-type="pdf" class="content-tab px-gutter-md py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">PDFs (3)</span>
+              </button>
+            </div>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Click any lecture to watch or download panel PDF</span>
+          </div>
+
+          <!-- Clean 2-Column Content Grid (full readable titles, no "Download allow" broken English) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+
+            <!-- Video 1 -->
+            <article data-kind="video" class="playlist-item p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-surface-container-highest hover:border-light-primary flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-start gap-gutter-md min-w-0">
+                <div class="w-10 h-10 rounded-lg bg-light-primary-tint text-light-on-primary-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+                </div>
+                <div class="min-w-0 flex flex-col gap-gutter-xs">
+                  <h2 class="font-title text-title-sm text-light-on-surface text-pretty" data-design-text-token="title-sm">Lec-01 · भौतिक राशियाँ एवं मात्रक (Units)</h2>
+                  <div class="flex flex-wrap items-center gap-gutter-sm font-body text-body-sm text-light-on-surface-variant">
+                    <span class="font-mono tabular-nums" data-design-text-token="body-sm">42:15</span>
+                    <span class="px-gutter-xs py-gutter-xs rounded-sm bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Completed</span>
+                  </div>
+                </div>
+              </div>
+              <button type="button" class="px-gutter-md py-gutter-xs rounded-md bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+                <span data-design-text-token="label-md">Watch</span>
+              </button>
+            </article>
+
+            <!-- PDF 1 -->
+            <article data-kind="pdf" class="playlist-item p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-surface-container-highest hover:border-light-primary flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-start gap-gutter-md min-w-0">
+                <div class="w-10 h-10 rounded-lg bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">description</span>
+                </div>
+                <div class="min-w-0 flex flex-col gap-gutter-xs">
+                  <h2 class="font-title text-title-sm text-light-on-surface text-pretty" data-design-text-token="title-sm">Lec-01 · Panel Notes &amp; SI Units Chart</h2>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">PDF · 18 pages · 2.4 MB</span>
+                </div>
+              </div>
+              <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change shrink-0">
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">download</span>
+                <span data-design-text-token="label-md">Download</span>
+              </button>
+            </article>
+
+            <!-- Video 2 -->
+            <article data-kind="video" class="playlist-item p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-surface-container-highest hover:border-light-primary flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-start gap-gutter-md min-w-0">
+                <div class="w-10 h-10 rounded-lg bg-light-primary-tint text-light-on-primary-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+                </div>
+                <div class="min-w-0 flex flex-col gap-gutter-xs">
+                  <h2 class="font-title text-title-sm text-light-on-surface text-pretty" data-design-text-token="title-sm">Lec-02 · विमीय सूत्र एवं विश्लेषण (Dimensions)</h2>
+                  <div class="flex flex-wrap items-center gap-gutter-sm font-body text-body-sm text-light-on-surface-variant">
+                    <span class="font-mono tabular-nums" data-design-text-token="body-sm">44:00</span>
+                    <span class="px-gutter-xs py-gutter-xs rounded-sm bg-light-primary-tint text-light-on-primary-tint font-label text-label-sm" data-design-text-token="label-sm">65% watched</span>
+                  </div>
+                </div>
+              </div>
+              <button type="button" class="px-gutter-md py-gutter-xs rounded-md bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+                <span data-design-text-token="label-md">Resume</span>
+              </button>
+            </article>
+
+            <!-- PDF 2 -->
+            <article data-kind="pdf" class="playlist-item p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-surface-container-highest hover:border-light-primary flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-start gap-gutter-md min-w-0">
+                <div class="w-10 h-10 rounded-lg bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">description</span>
+                </div>
+                <div class="min-w-0 flex flex-col gap-gutter-xs">
+                  <h2 class="font-title text-title-sm text-light-on-surface text-pretty" data-design-text-token="title-sm">Lec-02 · Dimensional Formula DPP Sheet</h2>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">PDF · 14 pages · 1.9 MB</span>
+                </div>
+              </div>
+              <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change shrink-0">
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">download</span>
+                <span data-design-text-token="label-md">Download</span>
+              </button>
+            </article>
+
+            <!-- Video 3 -->
+            <article data-kind="video" class="playlist-item p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-surface-container-highest hover:border-light-primary flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-start gap-gutter-md min-w-0">
+                <div class="w-10 h-10 rounded-lg bg-light-primary-tint text-light-on-primary-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+                </div>
+                <div class="min-w-0 flex flex-col gap-gutter-xs">
+                  <h2 class="font-title text-title-sm text-light-on-surface text-pretty" data-design-text-token="title-sm">Lec-03 · त्रुटि विश्लेषण एवं सार्थक अंक (Errors)</h2>
+                  <span class="font-mono text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">38:50 · Up next</span>
+                </div>
+              </div>
+              <button type="button" class="px-gutter-md py-gutter-xs rounded-md bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+                <span data-design-text-token="label-md">Watch</span>
+              </button>
+            </article>
+
+            <!-- PDF 3 -->
+            <article data-kind="pdf" class="playlist-item p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-surface-container-highest hover:border-light-primary flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-start gap-gutter-md min-w-0">
+                <div class="w-10 h-10 rounded-lg bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">description</span>
+                </div>
+                <div class="min-w-0 flex flex-col gap-gutter-xs">
+                  <h2 class="font-title text-title-sm text-light-on-surface text-pretty" data-design-text-token="title-sm">Lec-03 · Error Analysis Practice Questions</h2>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">PDF · 12 pages · 1.5 MB</span>
+                </div>
+              </div>
+              <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change shrink-0">
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">download</span>
+                <span data-design-text-token="label-md">Download</span>
+              </button>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- 3. Physics Chapters Grid (Hidden by default; shown when breadcrumb "Physics" or "All Chapters" is clicked) -->
+        <section id="level-chapters" class="hidden bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <button type="button" class="open-chapter text-left p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-surface-container-highest hover:border-light-primary flex flex-col justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">folder</span>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+              <div>
+                <h2 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Ch-1 · मापन (Measurement)</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">9 Videos · 8 PDFs</p>
+              </div>
+            </button>
+            <button type="button" class="open-chapter text-left p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-surface-container-highest hover:border-light-primary flex flex-col justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">folder</span>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+              <div>
+                <h2 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Ch-2 · गति (Motion)</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">14 Videos · 14 PDFs</p>
+              </div>
+            </button>
+            <button type="button" class="open-chapter text-left p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-surface-container-highest hover:border-light-primary flex flex-col justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">folder</span>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+              <div>
+                <h2 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Ch-3 · बल तथा गति के नियम</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">12 Videos · 12 PDFs</p>
+              </div>
+            </button>
+            <button type="button" class="open-chapter text-left p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-surface-container-highest hover:border-light-primary flex flex-col justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">folder</span>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+              <div>
+                <h2 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Ch-4 · Work, Energy &amp; Power</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">6 Videos · 5 PDFs</p>
+              </div>
+            </button>
+          </div>
+        </section>
+
+        <!-- 4. Subject Folders Grid (Hidden by default; shown when breadcrumb "Course Playlist" is clicked) -->
+        <section id="level-subjects" class="hidden bg-light-surface-container-lowest border border-light-surface-container-highest rounded-xl p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg items-stretch">
+            <button type="button" class="open-subject text-left p-gutter-xl rounded-lg bg-light-surface-container-low border border-light-surface-container-highest hover:border-light-primary flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">folder</span>
+                <div>
+                  <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Physics</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">8 Chapters</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </button>
+            <button type="button" class="open-subject text-left p-gutter-xl rounded-lg bg-light-surface-container-low border border-light-surface-container-highest hover:border-light-primary flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">folder</span>
+                <div>
+                  <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Chemistry</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">8 Chapters</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </button>
+            <button type="button" class="open-subject text-left p-gutter-xl rounded-lg bg-light-surface-container-low border border-light-surface-container-highest hover:border-light-primary flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">folder</span>
+                <div>
+                  <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Maths</h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">5 Chapters</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.content-tab');
+      var items = document.querySelectorAll('.playlist-item');
+      var levelChapter = document.getElementById('level-chapter');
+      var levelChapters = document.getElementById('level-chapters');
+      var levelSubjects = document.getElementById('level-subjects');
+      var titleEl = document.getElementById('playlist-title');
+      var subtitleEl = document.getElementById('playlist-subtitle');
+      var backBtn = document.getElementById('playlist-back-btn');
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var kind = tab.getAttribute('data-type');
+          tabs.forEach(function (t) {
+            var selected = t === tab;
+            t.setAttribute('aria-selected', selected ? 'true' : 'false');
+            if (selected) {
+              t.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'shadow-sm');
+              t.classList.remove('text-light-on-surface-variant');
+            } else {
+              t.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'shadow-sm');
+              t.classList.add('text-light-on-surface-variant');
+            }
+          });
+          items.forEach(function (item) {
+            if (kind === 'all' || item.getAttribute('data-kind') === kind) {
+              item.classList.remove('hidden');
+            } else {
+              item.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      function showLevel(level) {
+        levelChapter.classList.toggle('hidden', level !== 'chapter');
+        levelChapters.classList.toggle('hidden', level !== 'chapters');
+        levelSubjects.classList.toggle('hidden', level !== 'subjects');
+        if (level === 'subjects') {
+          titleEl.textContent = 'Course Playlist';
+          subtitleEl.textContent = 'सेतु Batch — Polytechnic 2027 · 3 Subjects';
+        } else if (level === 'chapters') {
+          titleEl.textContent = 'Physics';
+          subtitleEl.textContent = 'सेतु Batch — Polytechnic 2027 · 8 Chapters';
+        } else {
+          titleEl.textContent = 'मापन (Measurement)';
+          subtitleEl.textContent = 'सेतु Batch — Polytechnic 2027 · 5 Lectures & 4 Panel PDFs';
+        }
+      }
+
+      document.querySelectorAll('.crumb-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          showLevel(btn.getAttribute('data-level'));
+        });
+      });
+
+      if (backBtn) {
+        backBtn.addEventListener('click', function () {
+          showLevel('chapters');
+        });
+      }
+
+      document.querySelectorAll('.open-subject').forEach(function (btn) {
+        btn.addEventListener('click', function () { showLevel('chapters'); });
+      });
+
+      document.querySelectorAll('.open-chapter').forEach(function (btn) {
+        btn.addEventListener('click', function () { showLevel('chapter'); });
+      });
+    })();
+  </script>
+
+
+
+</body></html>
